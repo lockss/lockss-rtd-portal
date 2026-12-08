@@ -48,6 +48,7 @@ This section discusses security issues related to the LOCKSS system.
 .. toctree::
    :hidden:
 
+   cve-2026-114938
    cve-2022-39135
    cve-2021-45105
    cve-2021-44228
