@@ -2,7 +2,7 @@
 Security
 ========
 
-:Last updated: 2026-11-18
+:Last updated: 2026-12-08
 
 This section discusses security issues related to the LOCKSS system.
 
@@ -16,7 +16,7 @@ This section discusses security issues related to the LOCKSS system.
       *  CVE-2026-114938
       *  Affects LOCKSS 2.x up to and including LOCKSS 2.0.91-beta2. Resolved in LOCKSS 2.0.92-beta2.
 
-         Also affects LOCKSS 1.x hosts that use Oracle Java SE 8 Enterprise Performance Pack version 8u511b33-perf or earlier.
+         Also affects LOCKSS 1.x hosts that use Oracle Java SE 8 Enterprise Performance Pack up to and including version 8u511b33-perf.
 
          :doc:`Read more... <cve-2026-114938>`
    *  *  2023-09-08
