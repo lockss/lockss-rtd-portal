@@ -2,7 +2,7 @@
 Security
 ========
 
-:Last updated: 2026-12-08
+:Last updated: 2026-12-10
 
 This section discusses security issues related to the LOCKSS system.
 
@@ -13,7 +13,7 @@ This section discusses security issues related to the LOCKSS system.
       *  Reference
       *  Summary
    *  *  2026-11-18
-      *  CVE-2026-114938
+      *  CVE-2026-114938 ("Java4Shell")
       *  Affects LOCKSS 2.x up to and including LOCKSS 2.0.91-beta2. Resolved in LOCKSS 2.0.92-beta2.
 
          Also affects LOCKSS 1.x hosts that use Oracle Java SE 8 Enterprise Performance Pack up to and including version 8u511b33-perf.
@@ -34,7 +34,7 @@ This section discusses security issues related to the LOCKSS system.
 
          :doc:`Read more... <cve-2021-45105>`
    *  *  2021-12-13
-      *  CVE-2021-44228
+      *  CVE-2021-44228 ("Log4Shell")
 
          CVE-2021-45046
 
